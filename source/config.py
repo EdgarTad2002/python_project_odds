@@ -30,12 +30,18 @@ MAX_CONCURRENT_REQUESTS: int = 10  # semaphore cap for aiohttp connections
 # Leagues to scan (The Odds API sport keys)
 # ---------------------------------------------------------------------------
 FOOTBALL_SPORTS: List[str] = [
+    # Top European leagues (off-season May–Jul, active Aug–May)
     "soccer_epl",
     "soccer_spain_la_liga",
     "soccer_germany_bundesliga",
     "soccer_italy_serie_a",
     "soccer_france_ligue_one",
     "soccer_uefa_champs_league",
+    # Currently active leagues
+    "soccer_fifa_world_cup",
+    "soccer_conmebol_copa_libertadores",
+    "soccer_conmebol_copa_sudamericana",
+    "soccer_brazil_campeonato",
 ]
 
 MARKETS: List[str] = ["h2h"]  # head-to-head: win / draw / lose
